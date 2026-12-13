@@ -1,6 +1,6 @@
 # SyntaxCircus.Godot.AgeAssurance
 
-Reusable Godot 4.7.2 age signals for iOS and Google Play. No app-specific age policy, account, legal text, save format or UI. No calls happen at plugin construction. Explicit `await provider.check(minimum_age, allow_prompt)` returns `status`, `eligibility`, `restriction`, `approval`, and regulatory `requirements` (obligations, not pending consent).
+Reusable Godot 4.8 age signals for iOS and Google Play. No app-specific age policy, account, legal text, save format or UI. No calls happen at plugin construction. Explicit `await provider.check(minimum_age, allow_prompt)` returns `status`, `eligibility`, `restriction`, `approval`, and regulatory `requirements` (obligations, not pending consent).
 
 `status`: shared/declined/unavailable/verification_required/recheck_required. `eligibility`: eligible/below_minimum/unknown. `restriction`: empty/below_minimum/verification_required/approval_required/recheck_required. Approval remains independent of age. Unknown is never proof of adulthood. A successful silent Google response that loses previously shared bounds needs an explicit access recheck; it is not proof of either optional refusal or mandatory verification. A confirmed optional decline clears only this recheck restriction. The fake provider runs the same normalizer and supports held asynchronous results. Runtime data stays in memory; never log or upload it. No DOB, declaration source or platform install ID is read.
 

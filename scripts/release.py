@@ -47,7 +47,7 @@ def package(root=ROOT, source_only=False, version=None, output=None, source_comm
     manifest = {'library': LIBRARY, 'version': version,
                 'source': 'https://github.com/Syntax-Circus/'+LIBRARY,
                 'release': 'https://github.com/Syntax-Circus/'+LIBRARY+'/releases/tag/v'+version,
-                'archive': archive_name, 'license': 'MIT', 'godot': '4.7.2',
+                'archive': archive_name, 'license': 'MIT', 'godot': '4.8',
                 'source_only': source_only, 'files': [{'path': name, 'sha256': hashlib.sha256(data).hexdigest()}
                     for name, data in sorted(payload.items())]}
     if source_commit is not None: manifest['source_commit'] = source_commit

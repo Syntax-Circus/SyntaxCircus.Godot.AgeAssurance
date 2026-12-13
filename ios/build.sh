@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 set -euo pipefail
-: "${GODOT_SOURCE:?Set matching configured Godot 4.7.2 source}"
+: "${GODOT_SOURCE:?Set matching configured Godot 4.8 source}"
 source_dir="$(cd "$(dirname "$0")" && pwd)"
 app="${1:?Pass consumer Godot app directory}"
 out="$app/ios/plugins/age_assurance"
