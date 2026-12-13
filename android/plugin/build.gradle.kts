@@ -7,7 +7,7 @@ android {
     kotlinOptions { jvmTarget = "17" }
 }
 dependencies {
-    compileOnly("org.godotengine:godot:4.7.2.stable")
+    compileOnly("org.godotengine:godot:4.8.0.stable")
     implementation("com.google.android.play:age-signals:0.0.4")
     testImplementation("junit:junit:4.13.2")
 }
